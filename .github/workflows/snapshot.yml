@@ -4,6 +4,8 @@ name: Market snapshot
 # The commit to main triggers the Cloudflare deploy, so the site shows the new numbers.
 # main is protected (PRs only), and a repo ruleset can't exempt the built-in Actions token, so the
 # push uses a write deploy key (secret SNAPSHOT_DEPLOY_KEY), which the "Protect main" ruleset allows.
+# The key is only loaded in the final push step. The install and build steps, which run third-party
+# code, never see it. The secret lives in the "snapshot" environment, limited to the main branch.
 on:
   schedule:
     - cron: "30 11 * * 1-5"
@@ -20,12 +22,13 @@ jobs:
   snapshot:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    environment: snapshot
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          ssh-key: ${{ secrets.SNAPSHOT_DEPLOY_KEY }}
+          persist-credentials: false
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.12"
 
@@ -40,14 +43,30 @@ jobs:
       - name: Build snapshot
         run: python scripts/snapshot.py
 
-      - name: Commit if changed
+      - name: Check for changes
+        id: changes
         run: |
           git add public/data/snapshot.json
           if git diff --cached --quiet; then
             echo "No change"
-            exit 0
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Commit and push
+        if: steps.changes.outputs.changed == 'true' && github.ref == 'refs/heads/main'
+        env:
+          DEPLOY_KEY: ${{ secrets.SNAPSHOT_DEPLOY_KEY }}
+        run: |
+          key="$RUNNER_TEMP/snapshot_deploy_key"
+          known_hosts="$RUNNER_TEMP/known_hosts"
+          trap 'rm -f "$key" "$known_hosts"' EXIT
+          (umask 077; printf '%s\n' "$DEPLOY_KEY" > "$key")
+          echo "github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl" > "$known_hosts"
+          export GIT_SSH_COMMAND="ssh -i $key -o IdentitiesOnly=yes -o UserKnownHostsFile=$known_hosts -o StrictHostKeyChecking=yes"
+          git remote set-url origin git@github.com:psxdata/psxdata-site.git
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update market snapshot"
-          git push
+          git push origin HEAD:main
