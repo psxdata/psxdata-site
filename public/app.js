@@ -107,9 +107,11 @@
       `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">` +
       ticks.map((t) => `<line class="grid" x1="0" x2="${W}" y1="${(yPct(t) * H / 100).toFixed(1)}" y2="${(yPct(t) * H / 100).toFixed(1)}"/>`).join("") +
       `<path class="area" d="${line}L${W},${H}L0,${H}Z"/><path class="line" pathLength="1" d="${line}"/></svg>` +
-      ticks.map((t) => `<span class="grid-label" style="top:${yPct(t)}%">${intf.format(Math.round(t))}</span>`).join("") +
+      ticks.map((t) => `<span class="grid-label" data-top="${yPct(t)}">${intf.format(Math.round(t))}</span>`).join("") +
       `<div class="crosshair" hidden></div><div class="dot" hidden></div><div class="tip" hidden></div>` +
       `<span class="visually-hidden" aria-live="polite"></span>`;
+
+    chart.querySelectorAll(".grid-label").forEach((el) => { el.style.top = el.dataset.top + "%"; });
 
     const first = series[0], last = series[series.length - 1];
     const change = (last[1] / first[1] - 1) * 100;
