@@ -1,20 +1,16 @@
 {
- "generated_at": "2026-11-27T20:07:50+00:00",
- "as_of": "2026-11-27",
+ "generated_at": "2026-12-01T00:13:02+00:00",
+ "as_of": "2026-11-30",
  "indices": {
   "KSE100": {
    "label": "KSE-100",
-   "close": 177663.9,
-   "change": -396.79,
-   "change_pct": -0.22,
-   "ytd_pct": 2.07,
-   "one_year_pct": 7.43,
-   "since": "2016-11-28",
+   "close": 176739.16,
+   "change": -924.74,
+   "change_pct": -0.52,
+   "ytd_pct": 1.54,
+   "one_year_pct": 6.04,
+   "since": "2016-12-01",
    "series": [
-    [
-     "2025-11-28",
-     166677.7
-    ],
     [
      "2025-12-01",
      168062.19
@@ -1002,88 +998,88 @@
     [
      "2026-11-27",
      177663.9
+    ],
+    [
+     "2026-11-30",
+     176739.16
     ]
    ],
    "movers": {
     "gainers": [
      {
-      "symbol": "YOUW",
-      "name": "Yousaf Weaving Mills Limited",
-      "price": 6.44,
-      "change_pct": 4.89
+      "symbol": "IBFL",
+      "name": "Ibrahim Fibres Limited",
+      "price": 248.22,
+      "change_pct": 5.22
      },
      {
-      "symbol": "JVDC",
-      "name": "Javedan Corporation Limited",
-      "price": 138.05,
-      "change_pct": 3.74
+      "symbol": "KTML",
+      "name": "Kohinoor Textile Mills Limited",
+      "price": 45.56,
+      "change_pct": 2.82
      },
      {
-      "symbol": "NATF",
-      "name": "National Foods Limited",
-      "price": 335.78,
-      "change_pct": 2.64
+      "symbol": "PTC",
+      "name": "Pakistan Telecommunication Company Ltd",
+      "price": 44.31,
+      "change_pct": 2.76
      },
      {
-      "symbol": "SHFA",
-      "name": "Shifa International Hospitals Limited",
-      "price": 447.04,
-      "change_pct": 1.95
+      "symbol": "CPHL",
+      "name": "Citi Pharma Ltd.",
+      "price": 63.31,
+      "change_pct": 2.61
      },
      {
-      "symbol": "SYS",
-      "name": "Systems Limited",
-      "price": 111.55,
-      "change_pct": 1.29
+      "symbol": "TRG",
+      "name": "TRG Pakistan Limited",
+      "price": 55.28,
+      "change_pct": 1.88
      }
     ],
     "losers": [
      {
       "symbol": "PGLC",
       "name": "Pak-Gulf Leasing Company Limited",
-      "price": 20.17,
-      "change_pct": -8.19
+      "price": 18.2,
+      "change_pct": -9.77
      },
      {
-      "symbol": "IBFL",
-      "name": "Ibrahim Fibres Limited",
-      "price": 235.91,
-      "change_pct": -3.74
+      "symbol": "SRVI",
+      "name": "Service Industries Limited",
+      "price": 169.56,
+      "change_pct": -3.89
      },
      {
-      "symbol": "GHNI",
-      "name": "Ghandhara Industries Limited",
-      "price": 1183.27,
-      "change_pct": -2.33
+      "symbol": "YOUW",
+      "name": "Yousaf Weaving Mills Limited",
+      "price": 6.24,
+      "change_pct": -3.11
      },
      {
-      "symbol": "CNERGY",
-      "name": "Cnergyico PK  Limited",
-      "price": 11.53,
-      "change_pct": -2.29
+      "symbol": "ILP",
+      "name": "Interloop Limited",
+      "price": 101.37,
+      "change_pct": -3.03
      },
      {
-      "symbol": "THCCL",
-      "name": "Thatta Cement Company Limited",
-      "price": 76.37,
-      "change_pct": -2.21
+      "symbol": "ENGROH",
+      "name": "Engro Holdings Limited",
+      "price": 297.02,
+      "change_pct": -2.78
      }
     ]
    }
   },
   "KMI30": {
    "label": "KMI-30",
-   "close": 256704.92,
-   "change": -885.94,
-   "change_pct": -0.34,
-   "ytd_pct": 3.29,
-   "one_year_pct": 8.27,
-   "since": "2016-11-28",
+   "close": 254906.3,
+   "change": -1798.62,
+   "change_pct": -0.7,
+   "ytd_pct": 2.56,
+   "one_year_pct": 6.51,
+   "since": "2016-12-01",
    "series": [
-    [
-     "2025-11-28",
-     239315.92
-    ],
     [
      "2025-12-01",
      241745.47
@@ -2071,71 +2067,75 @@
     [
      "2026-11-27",
      256704.92
+    ],
+    [
+     "2026-11-30",
+     254906.3
     ]
    ],
    "movers": {
     "gainers": [
      {
-      "symbol": "SYS",
-      "name": "Systems Limited",
-      "price": 111.55,
-      "change_pct": 1.29
+      "symbol": "TREET",
+      "name": "Treet Corporation Limited",
+      "price": 28.55,
+      "change_pct": 3.63
      },
      {
-      "symbol": "EFERT",
-      "name": "Engro Fertilizers Limited",
-      "price": 221.46,
-      "change_pct": 0.8
+      "symbol": "CPHL",
+      "name": "Citi Pharma Ltd.",
+      "price": 63.31,
+      "change_pct": 2.61
      },
      {
-      "symbol": "SSGC",
-      "name": "Sui Southern Gas Company Limited",
-      "price": 25.52,
-      "change_pct": 0.79
+      "symbol": "GHNI",
+      "name": "Ghandhara Industries Limited",
+      "price": 1198.99,
+      "change_pct": 1.33
      },
      {
-      "symbol": "NML",
-      "name": "Nishat Mills Limited",
-      "price": 134.09,
-      "change_pct": 0.28
+      "symbol": "SEARL",
+      "name": "The Searle Company Limited",
+      "price": 80.96,
+      "change_pct": 0.35
      },
      {
       "symbol": "FFC",
       "name": "Fauji Fertilizer Company Limited",
-      "price": 573.72,
-      "change_pct": 0.19
+      "price": 575.19,
+      "change_pct": 0.26
      }
     ],
     "losers": [
      {
-      "symbol": "GHNI",
-      "name": "Ghandhara Industries Limited",
-      "price": 1183.27,
-      "change_pct": -2.33
+      "symbol": "ENGROH",
+      "name": "Engro Holdings Limited",
+      "price": 297.02,
+      "change_pct": -2.78
      },
      {
-      "symbol": "PRL",
-      "name": "Pakistan Refinery Limited",
-      "price": 79.98,
-      "change_pct": -2.31
+      "symbol": "SSGC",
+      "name": "Sui Southern Gas Company Limited",
+      "price": 24.95,
+      "change_pct": -2.23
      },
      {
-      "symbol": "SNGP",
-      "name": "Sui Northern Gas Pipelines Limited",
-      "price": 90.29,
-      "change_pct": -1.99
+      "symbol": "PPL",
+      "name": "Pakistan Petroleum Limited",
+      "price": 218.65,
+      "change_pct": -1.59
      },
      {
-      "symbol": "FFL",
-      "name": "Fauji Foods Limited",
-      "price": 14.59,
-      "change_pct": -1.75
+      "symbol": "LUCK",
+      "name": "Lucky Cement Limited",
+      "price": 417.54,
+      "change_pct": -1.43
      },
      {
-      "symbol": "GAL",
-      "name": "Ghandhara Automobiles Limited",
-      "price": 529.45,
-      "change_pct": -1.32
+      "symbol": "NML",
+      "name": "Nishat Mills Limited",
+      "price": 132.2,
+      "change_pct": -1.41
      }
     ]
    }
@@ -2143,53 +2143,53 @@
  },
  "dividends": [
   {
-   "symbol": "LOTCHEM",
-   "sector": "Chemical",
-   "price": 25.21,
-   "dividend_yield": 24.57,
-   "pe_ratio": 7.44
-  },
-  {
    "symbol": "NBP",
    "sector": "Commercial Banks",
-   "price": 176.85,
+   "price": 178.16,
    "dividend_yield": 21.26,
-   "pe_ratio": 5.52
+   "pe_ratio": 5.56
   },
   {
    "symbol": "POL",
    "sector": "Oil & Gas Exploration Companies",
-   "price": 662.07,
+   "price": 662.11,
    "dividend_yield": 13.25,
    "pe_ratio": 5.42
   },
   {
    "symbol": "BAFL",
    "sector": "Commercial Banks",
-   "price": 59.88,
+   "price": 59.67,
    "dividend_yield": 13.19,
-   "pe_ratio": 3.0
+   "pe_ratio": 2.99
   },
   {
    "symbol": "HMB",
    "sector": "Commercial Banks",
-   "price": 104.0,
+   "price": 104.01,
    "dividend_yield": 12.3,
    "pe_ratio": 5.72
+  },
+  {
+   "symbol": "KAPCO",
+   "sector": "Power Generation & Distribution",
+   "price": 27.28,
+   "dividend_yield": 11.23,
+   "pe_ratio": 7.98
   }
  ],
  "quote": {
   "symbol": "LUCK",
   "sector": 804.0,
   "listed_in": "ACI,ALLSHR,KMI30,KMIALLSHR,KSE100,KSE100PR,KSE30,MII30,MZNPI,NBPPGI,NITPGI,UPP9",
-  "market_cap": 620588650000.0,
-  "price": 423.61,
-  "change_pct": -1.12,
-  "change_1y_pct": -6.19,
-  "pe_ratio": 12.63,
+  "market_cap": 611696100000.0,
+  "price": 417.54,
+  "change_pct": -1.43,
+  "change_1y_pct": -8.88,
+  "pe_ratio": 12.45,
   "dividend_yield": 1.2,
   "free_float": 439500000.0,
-  "volume_avg_30d": 1259712.0,
+  "volume_avg_30d": 1282422.0,
   "badge": null,
   "ex_flag": null,
   "traded_today": true,
@@ -2197,12 +2197,12 @@
   "sector_name": "CEMENT"
  },
  "stats": {
-  "tickers": 1071,
-  "screener_stocks": 759,
+  "tickers": 1072,
+  "screener_stocks": 760,
   "sectors": 37,
-  "downloads_last_month": 8593,
+  "downloads_last_month": 8270,
   "github_stars": 35,
-  "history_since": "2016-11-28"
+  "history_since": "2016-12-01"
  },
  "release": {
   "tag": "v1.5.0",
