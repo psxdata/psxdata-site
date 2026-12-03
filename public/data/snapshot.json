@@ -1,20 +1,16 @@
 {
- "generated_at": "2026-12-02T09:16:21+00:00",
- "as_of": "2026-12-02",
+ "generated_at": "2026-12-03T13:40:33+00:00",
+ "as_of": "2026-12-03",
  "indices": {
   "KSE100": {
    "label": "KSE-100",
-   "close": 177325.7,
-   "change": -255.78,
-   "change_pct": -0.14,
-   "ytd_pct": 1.88,
-   "one_year_pct": 5.78,
-   "since": "2016-12-02",
+   "close": 174242.8,
+   "change": -2852.08,
+   "change_pct": -1.61,
+   "ytd_pct": 0.11,
+   "one_year_pct": 4.87,
+   "since": "2016-12-05",
    "series": [
-    [
-     "2025-12-03",
-     166145.35
-    ],
     [
      "2025-12-04",
      166283.55
@@ -1001,89 +997,89 @@
     ],
     [
      "2026-12-02",
-     177325.7
+     177094.88
+    ],
+    [
+     "2026-12-03",
+     174242.8
     ]
    ],
    "movers": {
     "gainers": [
      {
+      "symbol": "SSOM",
+      "name": "S.S.Oil Mills Limited",
+      "price": 454.72,
+      "change_pct": 7.65
+     },
+     {
       "symbol": "BML",
       "name": "Bank Makramah Limited",
-      "price": 65.76,
-      "change_pct": 6.88
+      "price": 67.71,
+      "change_pct": 4.72
      },
      {
-      "symbol": "SYS",
-      "name": "Systems Limited",
-      "price": 117.25,
-      "change_pct": 4.52
-     },
-     {
-      "symbol": "FFL",
-      "name": "Fauji Foods Limited",
-      "price": 15.43,
-      "change_pct": 4.33
-     },
-     {
-      "symbol": "FATIMA",
-      "name": "Fatima Fertilizer Company Limited",
-      "price": 153.16,
+      "symbol": "FCCL",
+      "name": "Fauji Cement Company Limited",
+      "price": 61.65,
       "change_pct": 3.2
-     },
-     {
-      "symbol": "FHAM",
-      "name": "First Habib Modaraba",
-      "price": 29.39,
-      "change_pct": 2.8
-     }
-    ],
-    "losers": [
-     {
-      "symbol": "SRVI",
-      "name": "Service Industries Limited",
-      "price": 169.5,
-      "change_pct": -3.82
-     },
-     {
-      "symbol": "PIOC",
-      "name": "Pioneer Cement Limited",
-      "price": 276.1,
-      "change_pct": -2.0
      },
      {
       "symbol": "MLCF",
       "name": "Maple Leaf Cement Factory Limited",
-      "price": 105.41,
-      "change_pct": -1.9
+      "price": 107.59,
+      "change_pct": 2.22
      },
      {
-      "symbol": "TRG",
-      "name": "TRG Pakistan Limited",
-      "price": 55.15,
-      "change_pct": -1.78
+      "symbol": "YOUW",
+      "name": "Yousaf Weaving Mills Limited",
+      "price": 6.65,
+      "change_pct": 1.99
+     }
+    ],
+    "losers": [
+     {
+      "symbol": "UBL",
+      "name": "United Bank Limited",
+      "price": 380.97,
+      "change_pct": -10.0
      },
      {
-      "symbol": "JVDC",
-      "name": "Javedan Corporation Limited",
-      "price": 134.88,
-      "change_pct": -1.57
+      "symbol": "PGLC",
+      "name": "Pak-Gulf Leasing Company Limited",
+      "price": 18.92,
+      "change_pct": -6.43
+     },
+     {
+      "symbol": "AKBL",
+      "name": "Askari Bank Limited",
+      "price": 110.99,
+      "change_pct": -4.16
+     },
+     {
+      "symbol": "BAHL",
+      "name": "Bank AL Habib Limited",
+      "price": 160.22,
+      "change_pct": -3.75
+     },
+     {
+      "symbol": "PAKT",
+      "name": "Pakistan Tobacco Company Limited",
+      "price": 1540.92,
+      "change_pct": -3.25
      }
     ]
    }
   },
   "KMI30": {
    "label": "KMI-30",
-   "close": 255856.06,
-   "change": -384.63,
-   "change_pct": -0.15,
-   "ytd_pct": 2.94,
-   "one_year_pct": 6.38,
-   "since": "2016-12-02",
+   "close": 254127.73,
+   "change": -1287.68,
+   "change_pct": -0.5,
+   "ytd_pct": 2.25,
+   "one_year_pct": 6.82,
+   "since": "2016-12-05",
    "series": [
-    [
-     "2025-12-03",
-     237908.89
-    ],
     [
      "2025-12-04",
      238092.04
@@ -2070,72 +2066,76 @@
     ],
     [
      "2026-12-02",
-     255856.06
+     255415.41
+    ],
+    [
+     "2026-12-03",
+     254127.73
     ]
    ],
    "movers": {
     "gainers": [
      {
+      "symbol": "FCCL",
+      "name": "Fauji Cement Company Limited",
+      "price": 61.65,
+      "change_pct": 3.2
+     },
+     {
+      "symbol": "MLCF",
+      "name": "Maple Leaf Cement Factory Limited",
+      "price": 107.59,
+      "change_pct": 2.22
+     },
+     {
       "symbol": "SYS",
       "name": "Systems Limited",
-      "price": 117.25,
-      "change_pct": 4.52
+      "price": 118.84,
+      "change_pct": 1.69
      },
      {
-      "symbol": "FFL",
-      "name": "Fauji Foods Limited",
-      "price": 15.43,
-      "change_pct": 4.33
+      "symbol": "DGKC",
+      "name": "D.G. Khan Cement Company Limited",
+      "price": 202.47,
+      "change_pct": 1.13
      },
      {
-      "symbol": "EFERT",
-      "name": "Engro Fertilizers Limited",
-      "price": 220.59,
-      "change_pct": 0.79
-     },
-     {
-      "symbol": "TREET",
-      "name": "Treet Corporation Limited",
-      "price": 28.14,
-      "change_pct": 0.75
-     },
-     {
-      "symbol": "AIRLINK",
-      "name": "Air Link Communication Limited",
-      "price": 110.5,
-      "change_pct": 0.34
+      "symbol": "LUCK",
+      "name": "Lucky Cement Limited",
+      "price": 419.88,
+      "change_pct": 0.55
      }
     ],
     "losers": [
      {
-      "symbol": "MLCF",
-      "name": "Maple Leaf Cement Factory Limited",
-      "price": 105.41,
-      "change_pct": -1.9
+      "symbol": "MEBL",
+      "name": "Meezan Bank Limited",
+      "price": 530.19,
+      "change_pct": -2.57
      },
      {
-      "symbol": "NRL",
-      "name": "National Refinery Limited",
-      "price": 451.45,
-      "change_pct": -1.82
+      "symbol": "TREET",
+      "name": "Treet Corporation Limited",
+      "price": 27.26,
+      "change_pct": -2.05
      },
      {
-      "symbol": "NML",
-      "name": "Nishat Mills Limited",
-      "price": 131.0,
-      "change_pct": -1.53
-     },
-     {
-      "symbol": "CPHL",
-      "name": "Citi Pharma Ltd.",
-      "price": 63.31,
-      "change_pct": -1.26
+      "symbol": "SEARL",
+      "name": "The Searle Company Limited",
+      "price": 79.05,
+      "change_pct": -1.75
      },
      {
       "symbol": "ENGROH",
       "name": "Engro Holdings Limited",
-      "price": 298.65,
-      "change_pct": -1.03
+      "price": 294.85,
+      "change_pct": -1.4
+     },
+     {
+      "symbol": "CPHL",
+      "name": "Citi Pharma Ltd.",
+      "price": 62.87,
+      "change_pct": -1.27
      }
     ]
    }
@@ -2145,51 +2145,51 @@
   {
    "symbol": "NOVENTRA",
    "sector": "Chemical",
-   "price": 24.7,
+   "price": 24.28,
    "dividend_yield": 24.57,
-   "pe_ratio": 7.29
+   "pe_ratio": 7.16
   },
   {
    "symbol": "NBP",
    "sector": "Commercial Banks",
-   "price": 177.91,
+   "price": 171.87,
    "dividend_yield": 21.26,
-   "pe_ratio": 5.55
+   "pe_ratio": 5.36
   },
   {
    "symbol": "POL",
    "sector": "Oil & Gas Exploration Companies",
-   "price": 669.0,
+   "price": 667.38,
    "dividend_yield": 13.25,
-   "pe_ratio": 5.48
+   "pe_ratio": 5.46
   },
   {
    "symbol": "BAFL",
    "sector": "Commercial Banks",
-   "price": 60.37,
+   "price": 57.97,
    "dividend_yield": 13.19,
-   "pe_ratio": 3.03
+   "pe_ratio": 2.91
   },
   {
    "symbol": "HMB",
    "sector": "Commercial Banks",
-   "price": 104.0,
+   "price": 101.03,
    "dividend_yield": 12.3,
-   "pe_ratio": 5.72
+   "pe_ratio": 5.56
   }
  ],
  "quote": {
   "symbol": "LUCK",
   "sector": 804.0,
   "listed_in": "ACI,ALLSHR,KMI30,KMIALLSHR,KSE100,KSE100PR,KSE30,MII30,MZNPI,NBPPGI,NITPGI,UPP9",
-  "market_cap": 613102500000.0,
-  "price": 418.5,
-  "change_pct": -0.61,
-  "change_1y_pct": -12.21,
-  "pe_ratio": 12.48,
+  "market_cap": 615124200000.0,
+  "price": 419.88,
+  "change_pct": 0.55,
+  "change_1y_pct": -10.88,
+  "pe_ratio": 12.52,
   "dividend_yield": 1.2,
   "free_float": 439500000.0,
-  "volume_avg_30d": 1311929.0,
+  "volume_avg_30d": 1327712.0,
   "badge": null,
   "ex_flag": null,
   "traded_today": true,
@@ -2200,9 +2200,9 @@
   "tickers": 1076,
   "screener_stocks": 760,
   "sectors": 37,
-  "downloads_last_month": 8786,
+  "downloads_last_month": 8781,
   "github_stars": 35,
-  "history_since": "2016-12-02"
+  "history_since": "2016-12-05"
  },
  "release": {
   "tag": "v1.5.0",
