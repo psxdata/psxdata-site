@@ -1,20 +1,16 @@
 {
- "generated_at": "2026-12-03T13:40:33+00:00",
- "as_of": "2026-12-03",
+ "generated_at": "2026-12-04T19:50:20+00:00",
+ "as_of": "2026-12-04",
  "indices": {
   "KSE100": {
    "label": "KSE-100",
-   "close": 174242.8,
-   "change": -2852.08,
-   "change_pct": -1.61,
-   "ytd_pct": 0.11,
-   "one_year_pct": 4.87,
+   "close": 173789.31,
+   "change": -453.49,
+   "change_pct": -0.26,
+   "ytd_pct": -0.15,
+   "one_year_pct": 4.51,
    "since": "2016-12-05",
    "series": [
-    [
-     "2025-12-04",
-     166283.55
-    ],
     [
      "2025-12-05",
      167085.58
@@ -1002,6 +998,10 @@
     [
      "2026-12-03",
      174242.8
+    ],
+    [
+     "2026-12-04",
+     173789.31
     ]
    ],
    "movers": {
@@ -1009,81 +1009,77 @@
      {
       "symbol": "SSOM",
       "name": "S.S.Oil Mills Limited",
-      "price": 454.72,
-      "change_pct": 7.65
+      "price": 497.13,
+      "change_pct": 9.33
      },
      {
-      "symbol": "BML",
-      "name": "Bank Makramah Limited",
-      "price": 67.71,
-      "change_pct": 4.72
+      "symbol": "AKBL",
+      "name": "Askari Bank Limited",
+      "price": 114.82,
+      "change_pct": 3.45
      },
      {
-      "symbol": "FCCL",
-      "name": "Fauji Cement Company Limited",
-      "price": 61.65,
-      "change_pct": 3.2
+      "symbol": "MEBL",
+      "name": "Meezan Bank Limited",
+      "price": 545.07,
+      "change_pct": 2.81
      },
      {
-      "symbol": "MLCF",
-      "name": "Maple Leaf Cement Factory Limited",
-      "price": 107.59,
-      "change_pct": 2.22
+      "symbol": "BAHL",
+      "name": "Bank AL Habib Limited",
+      "price": 164.11,
+      "change_pct": 2.43
      },
      {
-      "symbol": "YOUW",
-      "name": "Yousaf Weaving Mills Limited",
-      "price": 6.65,
-      "change_pct": 1.99
+      "symbol": "BNWM",
+      "name": "Bannu Woollen Mills Limited",
+      "price": 66.47,
+      "change_pct": 2.34
      }
     ],
     "losers": [
      {
       "symbol": "UBL",
       "name": "United Bank Limited",
-      "price": 380.97,
+      "price": 342.87,
       "change_pct": -10.0
      },
      {
-      "symbol": "PGLC",
-      "name": "Pak-Gulf Leasing Company Limited",
-      "price": 18.92,
-      "change_pct": -6.43
+      "symbol": "MLCF",
+      "name": "Maple Leaf Cement Factory Limited",
+      "price": 100.94,
+      "change_pct": -6.18
      },
      {
-      "symbol": "AKBL",
-      "name": "Askari Bank Limited",
-      "price": 110.99,
-      "change_pct": -4.16
+      "symbol": "PIOC",
+      "name": "Pioneer Cement Limited",
+      "price": 265.71,
+      "change_pct": -5.93
      },
      {
-      "symbol": "BAHL",
-      "name": "Bank AL Habib Limited",
-      "price": 160.22,
-      "change_pct": -3.75
+      "symbol": "FCCL",
+      "name": "Fauji Cement Company Limited",
+      "price": 58.32,
+      "change_pct": -5.4
      },
      {
-      "symbol": "PAKT",
-      "name": "Pakistan Tobacco Company Limited",
-      "price": 1540.92,
-      "change_pct": -3.25
+      "symbol": "BML",
+      "name": "Bank Makramah Limited",
+      "price": 65.45,
+      "change_pct": -3.34
      }
     ]
    }
   },
   "KMI30": {
    "label": "KMI-30",
-   "close": 254127.73,
-   "change": -1287.68,
-   "change_pct": -0.5,
-   "ytd_pct": 2.25,
-   "one_year_pct": 6.82,
+   "close": 255270.48,
+   "change": 1142.75,
+   "change_pct": 0.45,
+   "ytd_pct": 2.71,
+   "one_year_pct": 7.22,
    "since": "2016-12-05",
    "series": [
-    [
-     "2025-12-04",
-     238092.04
-    ],
     [
      "2025-12-05",
      239923.35
@@ -2071,71 +2067,75 @@
     [
      "2026-12-03",
      254127.73
+    ],
+    [
+     "2026-12-04",
+     255270.48
     ]
    ],
    "movers": {
     "gainers": [
      {
-      "symbol": "FCCL",
-      "name": "Fauji Cement Company Limited",
-      "price": 61.65,
-      "change_pct": 3.2
-     },
-     {
-      "symbol": "MLCF",
-      "name": "Maple Leaf Cement Factory Limited",
-      "price": 107.59,
-      "change_pct": 2.22
-     },
-     {
-      "symbol": "SYS",
-      "name": "Systems Limited",
-      "price": 118.84,
-      "change_pct": 1.69
-     },
-     {
-      "symbol": "DGKC",
-      "name": "D.G. Khan Cement Company Limited",
-      "price": 202.47,
-      "change_pct": 1.13
-     },
-     {
-      "symbol": "LUCK",
-      "name": "Lucky Cement Limited",
-      "price": 419.88,
-      "change_pct": 0.55
-     }
-    ],
-    "losers": [
-     {
       "symbol": "MEBL",
       "name": "Meezan Bank Limited",
-      "price": 530.19,
-      "change_pct": -2.57
+      "price": 545.07,
+      "change_pct": 2.81
      },
      {
-      "symbol": "TREET",
-      "name": "Treet Corporation Limited",
-      "price": 27.26,
-      "change_pct": -2.05
-     },
-     {
-      "symbol": "SEARL",
-      "name": "The Searle Company Limited",
-      "price": 79.05,
-      "change_pct": -1.75
+      "symbol": "PRL",
+      "name": "Pakistan Refinery Limited",
+      "price": 79.88,
+      "change_pct": 2.29
      },
      {
       "symbol": "ENGROH",
       "name": "Engro Holdings Limited",
-      "price": 294.85,
-      "change_pct": -1.4
+      "price": 300.18,
+      "change_pct": 1.81
+     },
+     {
+      "symbol": "HUBC",
+      "name": "The Hub Power Company Limited",
+      "price": 213.84,
+      "change_pct": 1.6
+     },
+     {
+      "symbol": "EFERT",
+      "name": "Engro Fertilizers Limited",
+      "price": 220.94,
+      "change_pct": 1.57
+     }
+    ],
+    "losers": [
+     {
+      "symbol": "MLCF",
+      "name": "Maple Leaf Cement Factory Limited",
+      "price": 100.94,
+      "change_pct": -6.18
+     },
+     {
+      "symbol": "FCCL",
+      "name": "Fauji Cement Company Limited",
+      "price": 58.32,
+      "change_pct": -5.4
+     },
+     {
+      "symbol": "DGKC",
+      "name": "D.G. Khan Cement Company Limited",
+      "price": 196.98,
+      "change_pct": -2.71
      },
      {
       "symbol": "CPHL",
       "name": "Citi Pharma Ltd.",
-      "price": 62.87,
-      "change_pct": -1.27
+      "price": 61.67,
+      "change_pct": -1.91
+     },
+     {
+      "symbol": "SYS",
+      "name": "Systems Limited",
+      "price": 116.63,
+      "change_pct": -1.86
      }
     ]
    }
@@ -2145,51 +2145,51 @@
   {
    "symbol": "NOVENTRA",
    "sector": "Chemical",
-   "price": 24.28,
+   "price": 24.32,
    "dividend_yield": 24.57,
-   "pe_ratio": 7.16
+   "pe_ratio": 7.17
   },
   {
    "symbol": "NBP",
    "sector": "Commercial Banks",
-   "price": 171.87,
+   "price": 173.34,
    "dividend_yield": 21.26,
-   "pe_ratio": 5.36
+   "pe_ratio": 5.41
   },
   {
    "symbol": "POL",
    "sector": "Oil & Gas Exploration Companies",
-   "price": 667.38,
+   "price": 668.59,
    "dividend_yield": 13.25,
-   "pe_ratio": 5.46
+   "pe_ratio": 5.47
   },
   {
    "symbol": "BAFL",
    "sector": "Commercial Banks",
-   "price": 57.97,
+   "price": 58.87,
    "dividend_yield": 13.19,
-   "pe_ratio": 2.91
+   "pe_ratio": 2.95
   },
   {
    "symbol": "HMB",
    "sector": "Commercial Banks",
-   "price": 101.03,
+   "price": 101.59,
    "dividend_yield": 12.3,
-   "pe_ratio": 5.56
+   "pe_ratio": 5.59
   }
  ],
  "quote": {
   "symbol": "LUCK",
   "sector": 804.0,
   "listed_in": "ACI,ALLSHR,KMI30,KMIALLSHR,KSE100,KSE100PR,KSE30,MII30,MZNPI,NBPPGI,NITPGI,UPP9",
-  "market_cap": 615124200000.0,
-  "price": 419.88,
-  "change_pct": 0.55,
-  "change_1y_pct": -10.88,
-  "pe_ratio": 12.52,
+  "market_cap": 612370000000.0,
+  "price": 418.0,
+  "change_pct": -0.45,
+  "change_1y_pct": -11.34,
+  "pe_ratio": 12.46,
   "dividend_yield": 1.2,
   "free_float": 439500000.0,
-  "volume_avg_30d": 1327712.0,
+  "volume_avg_30d": 1335028.0,
   "badge": null,
   "ex_flag": null,
   "traded_today": true,
