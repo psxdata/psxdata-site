@@ -1,24 +1,16 @@
 {
- "generated_at": "2026-12-10T01:38:45+00:00",
- "as_of": "2026-12-09",
+ "generated_at": "2026-12-11T04:34:30+00:00",
+ "as_of": "2026-12-11",
  "indices": {
   "KSE100": {
    "label": "KSE-100",
-   "close": 171934.69,
-   "change": 276.77,
-   "change_pct": 0.16,
-   "ytd_pct": -1.22,
-   "one_year_pct": 1.46,
+   "close": 170599.9,
+   "change": 39.13,
+   "change_pct": 0.02,
+   "ytd_pct": -1.98,
+   "one_year_pct": 1.2,
    "since": "2016-12-13",
    "series": [
-    [
-     "2025-12-10",
-     169451.86
-    ],
-    [
-     "2025-12-11",
-     168574.69
-    ],
     [
      "2025-12-12",
      169864.53
@@ -1002,92 +994,92 @@
     [
      "2026-12-09",
      171934.69
+    ],
+    [
+     "2026-12-10",
+     170560.77
+    ],
+    [
+     "2026-12-11",
+     170599.9
     ]
    ],
    "movers": {
     "gainers": [
      {
+      "symbol": "YOUW",
+      "name": "Yousaf Weaving Mills Limited",
+      "price": 7.3,
+      "change_pct": 4.14
+     },
+     {
+      "symbol": "PGLC",
+      "name": "Pak-Gulf Leasing Company Limited",
+      "price": 18.25,
+      "change_pct": 2.18
+     },
+     {
+      "symbol": "POWER",
+      "name": "Power Cement Limited",
+      "price": 21.19,
+      "change_pct": 1.58
+     },
+     {
       "symbol": "GHGL",
       "name": "Ghani Glass Limited",
-      "price": 38.66,
-      "change_pct": 3.65
+      "price": 38.8,
+      "change_pct": 1.39
      },
      {
-      "symbol": "SYS",
-      "name": "Systems Limited",
-      "price": 120.08,
-      "change_pct": 2.69
-     },
-     {
-      "symbol": "JDWS",
-      "name": "JDW Sugar Mills Limited",
-      "price": 917.96,
-      "change_pct": 2.57
-     },
-     {
-      "symbol": "PTC",
-      "name": "Pakistan Telecommunication Company Ltd",
-      "price": 44.54,
-      "change_pct": 2.39
-     },
-     {
-      "symbol": "CNERGY",
-      "name": "Cnergyico PK  Limited",
-      "price": 11.61,
-      "change_pct": 2.11
+      "symbol": "TPLRF1",
+      "name": "TPL REIT Fund I",
+      "price": 9.05,
+      "change_pct": 1.23
      }
     ],
     "losers": [
      {
-      "symbol": "YOUW",
-      "name": "Yousaf Weaving Mills Limited",
-      "price": 6.96,
-      "change_pct": -4.0
+      "symbol": "BML",
+      "name": "Bank Makramah Limited",
+      "price": 64.0,
+      "change_pct": -3.22
      },
      {
-      "symbol": "HGFA",
-      "name": "HBL Growth Fund",
-      "price": 13.6,
-      "change_pct": -2.16
+      "symbol": "THALL",
+      "name": "Thal Limited",
+      "price": 525.54,
+      "change_pct": -1.47
      },
      {
-      "symbol": "FATIMA",
-      "name": "Fatima Fertilizer Company Limited",
-      "price": 150.07,
-      "change_pct": -1.98
+      "symbol": "NESTLE",
+      "name": "Nestle Pakistan Limited",
+      "price": 7010.1,
+      "change_pct": -1.11
      },
      {
-      "symbol": "KOHC",
-      "name": "Kohat Cement Company Limited",
-      "price": 89.97,
-      "change_pct": -1.8
+      "symbol": "JDWS",
+      "name": "JDW Sugar Mills Limited",
+      "price": 910.02,
+      "change_pct": -1.04
      },
      {
-      "symbol": "UBL",
-      "name": "United Bank Limited",
-      "price": 318.85,
-      "change_pct": -1.68
+      "symbol": "FHAM",
+      "name": "First Habib Modaraba",
+      "price": 28.0,
+      "change_pct": -0.99
      }
     ]
    }
   },
   "KMI30": {
    "label": "KMI-30",
-   "close": 252698.36,
-   "change": 310.76,
-   "change_pct": 0.12,
-   "ytd_pct": 1.67,
-   "one_year_pct": 3.65,
+   "close": 251669.58,
+   "change": 344.24,
+   "change_pct": 0.14,
+   "ytd_pct": 1.26,
+   "one_year_pct": 3.95,
    "since": "2016-12-13",
    "series": [
-    [
-     "2025-12-10",
-     243290.27
-    ],
-    [
-     "2025-12-11",
-     242103.96
-    ],
     [
      "2025-12-12",
      244230.82
@@ -2071,71 +2063,79 @@
     [
      "2026-12-09",
      252698.36
+    ],
+    [
+     "2026-12-10",
+     251325.34
+    ],
+    [
+     "2026-12-11",
+     251669.58
     ]
    ],
    "movers": {
     "gainers": [
      {
-      "symbol": "NRL",
-      "name": "National Refinery Limited",
-      "price": 449.48,
-      "change_pct": 3.43
+      "symbol": "MLCF",
+      "name": "Maple Leaf Cement Factory Limited",
+      "price": 101.32,
+      "change_pct": 1.06
      },
      {
-      "symbol": "PRL",
-      "name": "Pakistan Refinery Limited",
-      "price": 81.34,
-      "change_pct": 3.16
+      "symbol": "DGKC",
+      "name": "D.G. Khan Cement Company Limited",
+      "price": 200.15,
+      "change_pct": 0.82
      },
      {
-      "symbol": "SYS",
-      "name": "Systems Limited",
-      "price": 120.08,
-      "change_pct": 2.69
-     },
-     {
-      "symbol": "CNERGY",
-      "name": "Cnergyico PK  Limited",
-      "price": 11.61,
-      "change_pct": 2.11
-     },
-     {
-      "symbol": "NML",
-      "name": "Nishat Mills Limited",
-      "price": 129.77,
-      "change_pct": 0.71
-     }
-    ],
-    "losers": [
-     {
-      "symbol": "FATIMA",
-      "name": "Fatima Fertilizer Company Limited",
-      "price": 150.07,
-      "change_pct": -1.98
-     },
-     {
-      "symbol": "GHNI",
-      "name": "Ghandhara Industries Limited",
-      "price": 1145.5,
-      "change_pct": -1.51
+      "symbol": "FCCL",
+      "name": "Fauji Cement Company Limited",
+      "price": 57.65,
+      "change_pct": 0.65
      },
      {
       "symbol": "NCPL",
       "name": "Nishat Chunian Power Limited",
-      "price": 47.49,
-      "change_pct": -1.23
+      "price": 47.75,
+      "change_pct": 0.61
      },
      {
       "symbol": "LUCK",
       "name": "Lucky Cement Limited",
-      "price": 416.87,
+      "price": 417.0,
+      "change_pct": 0.52
+     }
+    ],
+    "losers": [
+     {
+      "symbol": "NRL",
+      "name": "National Refinery Limited",
+      "price": 451.1,
       "change_pct": -0.57
      },
      {
       "symbol": "PIBTL",
       "name": "Pakistan International Bulk Terminal",
-      "price": 12.76,
-      "change_pct": -0.47
+      "price": 12.4,
+      "change_pct": -0.48
+     },
+     {
+      "symbol": "CNERGY",
+      "name": "Cnergyico PK  Limited",
+      "price": 11.58,
+      "change_pct": -0.43
+     },
+     {
+      "symbol": "MEBL",
+      "name": "Meezan Bank Limited",
+      "price": 537.51,
+      "change_pct": -0.35
+     },
+     {
+      "symbol": "PRL",
+      "name": "Pakistan Refinery Limited",
+      "price": 81.1,
+      "change_pct": -0.32
      }
     ]
    }
@@ -2145,35 +2145,35 @@
   {
    "symbol": "NOVENTRA",
    "sector": "Chemical",
-   "price": 24.0,
+   "price": 24.08,
    "dividend_yield": 24.57,
-   "pe_ratio": 7.08
+   "pe_ratio": 7.1
   },
   {
    "symbol": "NBP",
    "sector": "Commercial Banks",
-   "price": 176.97,
+   "price": 176.48,
    "dividend_yield": 21.26,
-   "pe_ratio": 5.52
+   "pe_ratio": 5.51
   },
   {
    "symbol": "POL",
    "sector": "Oil & Gas Exploration Companies",
-   "price": 663.27,
+   "price": 665.99,
    "dividend_yield": 13.25,
-   "pe_ratio": 5.43
+   "pe_ratio": 5.45
   },
   {
    "symbol": "BAFL",
    "sector": "Commercial Banks",
-   "price": 56.94,
+   "price": 57.0,
    "dividend_yield": 13.19,
-   "pe_ratio": 2.85
+   "pe_ratio": 2.86
   },
   {
    "symbol": "HMB",
    "sector": "Commercial Banks",
-   "price": 102.09,
+   "price": 102.19,
    "dividend_yield": 12.3,
    "pe_ratio": 5.62
   }
@@ -2182,14 +2182,14 @@
   "symbol": "LUCK",
   "sector": 804.0,
   "listed_in": "ACI,ALLSHR,KMI30,KMIALLSHR,KSE100,KSE100PR,KSE30,MII30,MZNPI,NBPPGI,NITPGI,UPP9",
-  "market_cap": 610714550000.0,
-  "price": 416.87,
-  "change_pct": -0.57,
-  "change_1y_pct": -14.21,
+  "market_cap": 610905000000.0,
+  "price": 417.0,
+  "change_pct": 0.52,
+  "change_1y_pct": -14.42,
   "pe_ratio": 12.43,
   "dividend_yield": 1.2,
   "free_float": 439500000.0,
-  "volume_avg_30d": 1355957.0,
+  "volume_avg_30d": 1320983.0,
   "badge": null,
   "ex_flag": null,
   "traded_today": true,
@@ -2197,10 +2197,10 @@
   "sector_name": "CEMENT"
  },
  "stats": {
-  "tickers": 1076,
+  "tickers": 1077,
   "screener_stocks": 760,
   "sectors": 37,
-  "downloads_last_month": 8637,
+  "downloads_last_month": 8418,
   "github_stars": 38,
   "history_since": "2016-12-13"
  },
