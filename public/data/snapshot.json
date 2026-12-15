@@ -1,24 +1,16 @@
 {
- "generated_at": "2026-12-12T04:24:54+00:00",
- "as_of": "2026-12-11",
+ "generated_at": "2026-12-15T08:50:11+00:00",
+ "as_of": "2026-12-15",
  "indices": {
   "KSE100": {
    "label": "KSE-100",
-   "close": 170407.69,
-   "change": -153.08,
-   "change_pct": -0.09,
-   "ytd_pct": -2.1,
-   "one_year_pct": 1.09,
-   "since": "2016-12-13",
+   "close": 170286.37,
+   "change": 83.48,
+   "change_pct": 0.05,
+   "ytd_pct": -2.16,
+   "one_year_pct": -0.27,
+   "since": "2016-12-15",
    "series": [
-    [
-     "2025-12-12",
-     169864.53
-    ],
-    [
-     "2025-12-15",
-     170741.35
-    ],
     [
      "2025-12-16",
      170447.3
@@ -1002,92 +994,92 @@
     [
      "2026-12-11",
      170407.69
+    ],
+    [
+     "2026-12-14",
+     170202.89
+    ],
+    [
+     "2026-12-15",
+     170286.37
     ]
    ],
    "movers": {
     "gainers": [
      {
-      "symbol": "IBFL",
-      "name": "Ibrahim Fibres Limited",
-      "price": 251.63,
-      "change_pct": 7.02
+      "symbol": "NATF",
+      "name": "National Foods Limited",
+      "price": 69.79,
+      "change_pct": 1.97
      },
      {
       "symbol": "SSOM",
       "name": "S.S.Oil Mills Limited",
-      "price": 657.65,
-      "change_pct": 5.29
+      "price": 619.0,
+      "change_pct": 1.34
      },
      {
-      "symbol": "MLCF",
-      "name": "Maple Leaf Cement Factory Limited",
-      "price": 103.68,
-      "change_pct": 3.41
+      "symbol": "NBP",
+      "name": "National Bank of Pakistan",
+      "price": 178.59,
+      "change_pct": 1.32
      },
      {
-      "symbol": "KOHC",
-      "name": "Kohat Cement Company Limited",
-      "price": 90.35,
-      "change_pct": 3.26
+      "symbol": "SCBPL",
+      "name": "Standard Chartered Bank (Pak) Ltd",
+      "price": 59.82,
+      "change_pct": 1.06
      },
      {
-      "symbol": "PIOC",
-      "name": "Pioneer Cement Limited",
-      "price": 269.36,
-      "change_pct": 3.09
+      "symbol": "EFERT",
+      "name": "Engro Fertilizers Limited",
+      "price": 221.5,
+      "change_pct": 0.91
      }
     ],
     "losers": [
      {
-      "symbol": "BML",
-      "name": "Bank Makramah Limited",
-      "price": 62.69,
-      "change_pct": -5.2
+      "symbol": "YOUW",
+      "name": "Yousaf Weaving Mills Limited",
+      "price": 6.58,
+      "change_pct": -5.19
      },
      {
       "symbol": "SAZEW",
       "name": "Sazgar Engineering Works Limited",
-      "price": 1359.22,
-      "change_pct": -3.34
+      "price": 1262.72,
+      "change_pct": -3.14
      },
      {
-      "symbol": "PGLC",
-      "name": "Pak-Gulf Leasing Company Limited",
-      "price": 17.29,
-      "change_pct": -3.19
+      "symbol": "NCPL",
+      "name": "Nishat Chunian Power Limited",
+      "price": 44.2,
+      "change_pct": -2.34
      },
      {
-      "symbol": "UBL",
-      "name": "United Bank Limited",
-      "price": 294.99,
-      "change_pct": -3.07
+      "symbol": "JDWS",
+      "name": "JDW Sugar Mills Limited",
+      "price": 899.98,
+      "change_pct": -1.97
      },
      {
-      "symbol": "MUREB",
-      "name": "Murree Brewery Company Limited",
-      "price": 900.23,
-      "change_pct": -2.08
+      "symbol": "ATRL",
+      "name": "Attock Refinery Limited",
+      "price": 848.8,
+      "change_pct": -1.44
      }
     ]
    }
   },
   "KMI30": {
    "label": "KMI-30",
-   "close": 251583.33,
-   "change": 257.99,
-   "change_pct": 0.1,
-   "ytd_pct": 1.22,
-   "one_year_pct": 3.92,
-   "since": "2016-12-13",
+   "close": 250986.91,
+   "change": 47.22,
+   "change_pct": 0.02,
+   "ytd_pct": 0.98,
+   "one_year_pct": 2.2,
+   "since": "2016-12-15",
    "series": [
-    [
-     "2025-12-12",
-     244230.82
-    ],
-    [
-     "2025-12-15",
-     245585.8
-    ],
     [
      "2025-12-16",
      244113.6
@@ -2071,71 +2063,79 @@
     [
      "2026-12-11",
      251583.33
+    ],
+    [
+     "2026-12-14",
+     250939.69
+    ],
+    [
+     "2026-12-15",
+     250986.91
     ]
    ],
    "movers": {
     "gainers": [
      {
-      "symbol": "MLCF",
-      "name": "Maple Leaf Cement Factory Limited",
-      "price": 103.68,
-      "change_pct": 3.41
+      "symbol": "EFERT",
+      "name": "Engro Fertilizers Limited",
+      "price": 221.5,
+      "change_pct": 0.91
      },
      {
-      "symbol": "FCCL",
-      "name": "Fauji Cement Company Limited",
-      "price": 58.88,
-      "change_pct": 2.79
+      "symbol": "LUCK",
+      "name": "Lucky Cement Limited",
+      "price": 420.1,
+      "change_pct": 0.74
      },
      {
-      "symbol": "DGKC",
-      "name": "D.G. Khan Cement Company Limited",
-      "price": 202.69,
-      "change_pct": 2.1
-     },
-     {
-      "symbol": "GHNI",
-      "name": "Ghandhara Industries Limited",
-      "price": 1153.89,
-      "change_pct": 1.94
-     },
-     {
-      "symbol": "FATIMA",
-      "name": "Fatima Fertilizer Company Limited",
-      "price": 150.0,
-      "change_pct": 0.99
-     }
-    ],
-    "losers": [
-     {
-      "symbol": "NRL",
-      "name": "National Refinery Limited",
-      "price": 436.42,
-      "change_pct": -3.81
-     },
-     {
-      "symbol": "SAZEW",
-      "name": "Sazgar Engineering Works Limited",
-      "price": 1359.22,
-      "change_pct": -3.34
+      "symbol": "MTL",
+      "name": "Millat Tractors Limited",
+      "price": 295.59,
+      "change_pct": 0.38
      },
      {
       "symbol": "PRL",
       "name": "Pakistan Refinery Limited",
-      "price": 79.15,
-      "change_pct": -2.72
+      "price": 79.46,
+      "change_pct": 0.37
      },
      {
-      "symbol": "CNERGY",
-      "name": "Cnergyico PK  Limited",
-      "price": 11.4,
-      "change_pct": -1.98
+      "symbol": "PSO",
+      "name": "Pakistan State Oil Company Limited",
+      "price": 354.06,
+      "change_pct": 0.31
+     }
+    ],
+    "losers": [
+     {
+      "symbol": "SAZEW",
+      "name": "Sazgar Engineering Works Limited",
+      "price": 1262.72,
+      "change_pct": -3.14
+     },
+     {
+      "symbol": "NCPL",
+      "name": "Nishat Chunian Power Limited",
+      "price": 44.2,
+      "change_pct": -2.34
      },
      {
       "symbol": "ATRL",
       "name": "Attock Refinery Limited",
-      "price": 874.34,
-      "change_pct": -1.57
+      "price": 848.8,
+      "change_pct": -1.44
+     },
+     {
+      "symbol": "PAEL",
+      "name": "Pak Elektron Limited",
+      "price": 31.55,
+      "change_pct": -1.31
+     },
+     {
+      "symbol": "FFL",
+      "name": "Fauji Foods Limited",
+      "price": 14.35,
+      "change_pct": -0.97
      }
     ]
    }
@@ -2145,35 +2145,35 @@
   {
    "symbol": "NOVENTRA",
    "sector": "Chemical",
-   "price": 24.11,
+   "price": 24.15,
    "dividend_yield": 24.57,
-   "pe_ratio": 7.11
+   "pe_ratio": 7.12
   },
   {
    "symbol": "NBP",
    "sector": "Commercial Banks",
-   "price": 176.48,
+   "price": 178.59,
    "dividend_yield": 21.26,
-   "pe_ratio": 5.51
+   "pe_ratio": 5.57
   },
   {
    "symbol": "POL",
    "sector": "Oil & Gas Exploration Companies",
-   "price": 666.96,
+   "price": 668.5,
    "dividend_yield": 13.25,
-   "pe_ratio": 5.46
+   "pe_ratio": 5.47
   },
   {
    "symbol": "BAFL",
    "sector": "Commercial Banks",
-   "price": 57.14,
+   "price": 58.56,
    "dividend_yield": 13.19,
-   "pe_ratio": 2.86
+   "pe_ratio": 2.94
   },
   {
    "symbol": "HMB",
    "sector": "Commercial Banks",
-   "price": 102.42,
+   "price": 102.4,
    "dividend_yield": 12.3,
    "pe_ratio": 5.63
   }
@@ -2182,14 +2182,14 @@
   "symbol": "LUCK",
   "sector": 804.0,
   "listed_in": "ACI,ALLSHR,KMI30,KMIALLSHR,KSE100,KSE100PR,KSE30,MII30,MZNPI,NBPPGI,NITPGI,UPP9",
-  "market_cap": 613732450000.0,
-  "price": 418.93,
-  "change_pct": 0.99,
+  "market_cap": 615446500000.0,
+  "price": 420.1,
+  "change_pct": 0.74,
   "change_1y_pct": -14.02,
-  "pe_ratio": 12.49,
+  "pe_ratio": 12.53,
   "dividend_yield": 1.2,
   "free_float": 439500000.0,
-  "volume_avg_30d": 1320983.0,
+  "volume_avg_30d": 1322703.0,
   "badge": null,
   "ex_flag": null,
   "traded_today": true,
@@ -2197,12 +2197,12 @@
   "sector_name": "CEMENT"
  },
  "stats": {
-  "tickers": 1077,
+  "tickers": 1082,
   "screener_stocks": 760,
   "sectors": 37,
-  "downloads_last_month": 8394,
+  "downloads_last_month": 8184,
   "github_stars": 38,
-  "history_since": "2016-12-13"
+  "history_since": "2016-12-15"
  },
  "release": {
   "tag": "v1.5.0",
