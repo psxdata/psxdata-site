@@ -1,20 +1,16 @@
 {
- "generated_at": "2026-12-16T20:23:30+00:00",
- "as_of": "2026-12-16",
+ "generated_at": "2026-12-17T17:16:48+00:00",
+ "as_of": "2026-12-17",
  "indices": {
   "KSE100": {
    "label": "KSE-100",
-   "close": 169811.19,
-   "change": -352.34,
-   "change_pct": -0.21,
-   "ytd_pct": -2.44,
-   "one_year_pct": -0.37,
+   "close": 168899.44,
+   "change": -911.75,
+   "change_pct": -0.54,
+   "ytd_pct": -2.96,
+   "one_year_pct": -0.83,
    "since": "2016-12-19",
    "series": [
-    [
-     "2025-12-17",
-     170313.86
-    ],
     [
      "2025-12-18",
      171960.65
@@ -1002,6 +998,10 @@
     [
      "2026-12-16",
      169811.19
+    ],
+    [
+     "2026-12-17",
+     168899.44
     ]
    ],
    "movers": {
@@ -1009,81 +1009,77 @@
      {
       "symbol": "SSOM",
       "name": "S.S.Oil Mills Limited",
-      "price": 707.91,
-      "change_pct": 10.0
+      "price": 778.35,
+      "change_pct": 9.95
      },
      {
-      "symbol": "UBL",
-      "name": "United Bank Limited",
-      "price": 303.5,
-      "change_pct": 4.17
+      "symbol": "SAZEW",
+      "name": "Sazgar Engineering Works Limited",
+      "price": 1271.39,
+      "change_pct": 3.39
      },
      {
-      "symbol": "HGFA",
-      "name": "HBL Growth Fund",
-      "price": 13.97,
-      "change_pct": 3.48
+      "symbol": "TPLRF1",
+      "name": "TPL REIT Fund I",
+      "price": 8.18,
+      "change_pct": 1.11
      },
      {
-      "symbol": "ABOT",
-      "name": "Abbott Laboratories (Pakistan) Limited",
-      "price": 1054.68,
-      "change_pct": 1.53
+      "symbol": "PIBTL",
+      "name": "Pakistan International Bulk Terminal",
+      "price": 12.26,
+      "change_pct": 0.91
      },
      {
-      "symbol": "JVDC",
-      "name": "Javedan Corporation Limited",
-      "price": 135.23,
-      "change_pct": 0.96
+      "symbol": "GLAXO",
+      "name": "GlaxoSmithKline Pakistan Limited",
+      "price": 332.02,
+      "change_pct": 0.62
      }
     ],
     "losers": [
      {
-      "symbol": "TPLRF1",
-      "name": "TPL REIT Fund I",
-      "price": 8.09,
-      "change_pct": -7.12
-     },
-     {
-      "symbol": "BML",
-      "name": "Bank Makramah Limited",
-      "price": 58.49,
-      "change_pct": -4.29
+      "symbol": "YOUW",
+      "name": "Yousaf Weaving Mills Limited",
+      "price": 6.03,
+      "change_pct": -4.13
      },
      {
       "symbol": "AIRLINK",
       "name": "Air Link Communication Limited",
-      "price": 102.08,
-      "change_pct": -3.97
+      "price": 97.94,
+      "change_pct": -4.06
      },
      {
-      "symbol": "YOUW",
-      "name": "Yousaf Weaving Mills Limited",
-      "price": 6.29,
-      "change_pct": -3.82
+      "symbol": "PGLC",
+      "name": "Pak-Gulf Leasing Company Limited",
+      "price": 15.89,
+      "change_pct": -3.99
      },
      {
-      "symbol": "NCPL",
-      "name": "Nishat Chunian Power Limited",
-      "price": 42.34,
-      "change_pct": -2.76
+      "symbol": "IBFL",
+      "name": "Ibrahim Fibres Limited",
+      "price": 236.89,
+      "change_pct": -3.88
+     },
+     {
+      "symbol": "GHNI",
+      "name": "Ghandhara Industries Limited",
+      "price": 1087.52,
+      "change_pct": -3.87
      }
     ]
    }
   },
   "KMI30": {
    "label": "KMI-30",
-   "close": 249237.26,
-   "change": -1722.18,
-   "change_pct": -0.69,
-   "ytd_pct": 0.28,
-   "one_year_pct": 2.1,
+   "close": 248074.5,
+   "change": -1162.76,
+   "change_pct": -0.47,
+   "ytd_pct": -0.19,
+   "one_year_pct": 2.4,
    "since": "2016-12-19",
    "series": [
-    [
-     "2025-12-17",
-     242259.69
-    ],
     [
      "2025-12-18",
      245023.89
@@ -2071,71 +2067,75 @@
     [
      "2026-12-16",
      249237.26
+    ],
+    [
+     "2026-12-17",
+     248074.5
     ]
    ],
    "movers": {
     "gainers": [
      {
+      "symbol": "SAZEW",
+      "name": "Sazgar Engineering Works Limited",
+      "price": 1271.39,
+      "change_pct": 3.39
+     },
+     {
       "symbol": "PIBTL",
       "name": "Pakistan International Bulk Terminal",
-      "price": 12.15,
+      "price": 12.26,
       "change_pct": 0.91
      },
      {
-      "symbol": "PRL",
-      "name": "Pakistan Refinery Limited",
-      "price": 79.74,
-      "change_pct": 0.67
+      "symbol": "SYS",
+      "name": "Systems Limited",
+      "price": 116.99,
+      "change_pct": 0.43
      },
      {
-      "symbol": "NRL",
-      "name": "National Refinery Limited",
-      "price": 430.65,
-      "change_pct": 0.62
+      "symbol": "MEBL",
+      "name": "Meezan Bank Limited",
+      "price": 540.29,
+      "change_pct": 0.39
      },
      {
-      "symbol": "PAEL",
-      "name": "Pak Elektron Limited",
-      "price": 29.85,
-      "change_pct": 0.51
-     },
-     {
-      "symbol": "FFL",
-      "name": "Fauji Foods Limited",
-      "price": 14.22,
-      "change_pct": 0.14
+      "symbol": "ENGROH",
+      "name": "Engro Holdings Limited",
+      "price": 302.01,
+      "change_pct": 0.01
      }
     ],
     "losers": [
      {
       "symbol": "AIRLINK",
       "name": "Air Link Communication Limited",
-      "price": 102.08,
-      "change_pct": -3.97
+      "price": 97.94,
+      "change_pct": -4.06
+     },
+     {
+      "symbol": "GHNI",
+      "name": "Ghandhara Industries Limited",
+      "price": 1087.52,
+      "change_pct": -3.87
+     },
+     {
+      "symbol": "NML",
+      "name": "Nishat Mills Limited",
+      "price": 122.99,
+      "change_pct": -2.03
+     },
+     {
+      "symbol": "SEARL",
+      "name": "The Searle Company Limited",
+      "price": 74.32,
+      "change_pct": -1.95
      },
      {
       "symbol": "NCPL",
       "name": "Nishat Chunian Power Limited",
-      "price": 42.34,
-      "change_pct": -2.76
-     },
-     {
-      "symbol": "SAZEW",
-      "name": "Sazgar Engineering Works Limited",
-      "price": 1229.75,
-      "change_pct": -2.36
-     },
-     {
-      "symbol": "SYS",
-      "name": "Systems Limited",
-      "price": 116.49,
-      "change_pct": -2.17
-     },
-     {
-      "symbol": "SNGP",
-      "name": "Sui Northern Gas Pipelines Limited",
-      "price": 83.44,
-      "change_pct": -2.01
+      "price": 41.53,
+      "change_pct": -1.91
      }
     ]
    }
@@ -2145,51 +2145,51 @@
   {
    "symbol": "NOVENTRA",
    "sector": "Chemical",
-   "price": 24.0,
+   "price": 23.5,
    "dividend_yield": 24.57,
-   "pe_ratio": 7.08
+   "pe_ratio": 6.93
   },
   {
    "symbol": "NBP",
    "sector": "Commercial Banks",
-   "price": 179.09,
+   "price": 176.97,
    "dividend_yield": 21.26,
-   "pe_ratio": 5.59
+   "pe_ratio": 5.52
   },
   {
    "symbol": "POL",
    "sector": "Oil & Gas Exploration Companies",
-   "price": 668.25,
+   "price": 670.15,
    "dividend_yield": 13.25,
-   "pe_ratio": 5.47
+   "pe_ratio": 5.48
   },
   {
    "symbol": "BAFL",
    "sector": "Commercial Banks",
-   "price": 58.28,
+   "price": 58.5,
    "dividend_yield": 13.19,
-   "pe_ratio": 2.92
+   "pe_ratio": 2.93
   },
   {
    "symbol": "HMB",
    "sector": "Commercial Banks",
-   "price": 103.0,
+   "price": 102.51,
    "dividend_yield": 12.3,
-   "pe_ratio": 5.67
+   "pe_ratio": 5.64
   }
  ],
  "quote": {
   "symbol": "LUCK",
   "sector": 804.0,
   "listed_in": "ACI,ALLSHR,KMI30,KMIALLSHR,KSE100,KSE100PR,KSE30,MII30,MZNPI,NBPPGI,NITPGI,UPP9",
-  "market_cap": 608473100000.0,
-  "price": 415.34,
-  "change_pct": -0.94,
-  "change_1y_pct": -14.94,
-  "pe_ratio": 12.38,
+  "market_cap": 600972300000.0,
+  "price": 410.22,
+  "change_pct": -1.23,
+  "change_1y_pct": -13.93,
+  "pe_ratio": 12.23,
   "dividend_yield": 1.2,
   "free_float": 439500000.0,
-  "volume_avg_30d": 1321592.0,
+  "volume_avg_30d": 1300106.0,
   "badge": null,
   "ex_flag": null,
   "traded_today": true,
@@ -2200,7 +2200,7 @@
   "tickers": 1082,
   "screener_stocks": 760,
   "sectors": 37,
-  "downloads_last_month": 8503,
+  "downloads_last_month": 8493,
   "github_stars": 38,
   "history_since": "2016-12-19"
  },
