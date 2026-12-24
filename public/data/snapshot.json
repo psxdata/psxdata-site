@@ -1,28 +1,16 @@
 {
- "generated_at": "2026-12-21T20:22:33+00:00",
- "as_of": "2026-12-21",
+ "generated_at": "2026-12-24T17:52:31+00:00",
+ "as_of": "2026-12-24",
  "indices": {
   "KSE100": {
    "label": "KSE-100",
-   "close": 167273.37,
-   "change": -1812.39,
-   "change_pct": -1.07,
-   "ytd_pct": -3.9,
-   "one_year_pct": -2.41,
-   "since": "2016-12-22",
+   "close": 167226.66,
+   "change": -244.52,
+   "change_pct": -0.15,
+   "ytd_pct": -3.92,
+   "one_year_pct": -2.11,
+   "since": "2016-12-26",
    "series": [
-    [
-     "2025-12-22",
-     171204.18
-    ],
-    [
-     "2025-12-23",
-     171073.73
-    ],
-    [
-     "2025-12-24",
-     170830.22
-    ],
     [
      "2025-12-26",
      172400.73
@@ -1002,96 +990,96 @@
     [
      "2026-12-21",
      167273.37
+    ],
+    [
+     "2026-12-22",
+     167507.73
+    ],
+    [
+     "2026-12-23",
+     167471.18
+    ],
+    [
+     "2026-12-24",
+     167226.66
     ]
    ],
    "movers": {
     "gainers": [
      {
-      "symbol": "JDWS",
-      "name": "JDW Sugar Mills Limited",
-      "price": 916.39,
-      "change_pct": 1.28
-     },
-     {
-      "symbol": "YOUW",
-      "name": "Yousaf Weaving Mills Limited",
-      "price": 6.02,
-      "change_pct": 0.84
-     },
-     {
-      "symbol": "SSOM",
-      "name": "S.S.Oil Mills Limited",
-      "price": 736.81,
-      "change_pct": 0.83
-     },
-     {
-      "symbol": "HINOON",
-      "name": "Highnoon Laboratories Limited",
-      "price": 966.1,
-      "change_pct": 0.7
-     },
-     {
-      "symbol": "KEL",
-      "name": "K-Electric Limited",
-      "price": 5.45,
-      "change_pct": 0.37
-     }
-    ],
-    "losers": [
-     {
       "symbol": "BML",
       "name": "Bank Makramah Limited",
-      "price": 49.59,
-      "change_pct": -9.93
+      "price": 55.81,
+      "change_pct": 8.75
+     },
+     {
+      "symbol": "SSGC",
+      "name": "Sui Southern Gas Company Limited",
+      "price": 22.87,
+      "change_pct": 3.48
      },
      {
       "symbol": "PGLC",
       "name": "Pak-Gulf Leasing Company Limited",
-      "price": 15.27,
-      "change_pct": -4.56
-     },
-     {
-      "symbol": "NATF",
-      "name": "National Foods Limited",
-      "price": 69.16,
-      "change_pct": -3.57
-     },
-     {
-      "symbol": "PPL",
-      "name": "Pakistan Petroleum Limited",
-      "price": 195.99,
-      "change_pct": -3.49
+      "price": 15.42,
+      "change_pct": 2.73
      },
      {
       "symbol": "FFL",
       "name": "Fauji Foods Limited",
-      "price": 13.7,
-      "change_pct": -3.32
+      "price": 14.06,
+      "change_pct": 2.18
+     },
+     {
+      "symbol": "POL",
+      "name": "Pakistan Oilfields Limited",
+      "price": 702.34,
+      "change_pct": 1.94
+     }
+    ],
+    "losers": [
+     {
+      "symbol": "YOUW",
+      "name": "Yousaf Weaving Mills Limited",
+      "price": 5.82,
+      "change_pct": -3.64
+     },
+     {
+      "symbol": "CNERGY",
+      "name": "Cnergyico PK  Limited",
+      "price": 10.33,
+      "change_pct": -3.64
+     },
+     {
+      "symbol": "NML",
+      "name": "Nishat Mills Limited",
+      "price": 120.28,
+      "change_pct": -2.49
+     },
+     {
+      "symbol": "NOVENTRA",
+      "name": "Noventra Limited",
+      "price": 24.5,
+      "change_pct": -2.12
+     },
+     {
+      "symbol": "CHCC",
+      "name": "Cherat Cement Company Limited",
+      "price": 280.5,
+      "change_pct": -1.98
      }
     ]
    }
   },
   "KMI30": {
    "label": "KMI-30",
-   "close": 244755.58,
-   "change": -3428.1,
-   "change_pct": -1.38,
-   "ytd_pct": -1.52,
-   "one_year_pct": 0.04,
-   "since": "2016-12-22",
+   "close": 245106.71,
+   "change": -335.11,
+   "change_pct": -0.14,
+   "ytd_pct": -1.38,
+   "one_year_pct": 0.88,
+   "since": "2016-12-26",
    "series": [
-    [
-     "2025-12-22",
-     244733.72
-    ],
-    [
-     "2025-12-23",
-     243705.75
-    ],
-    [
-     "2025-12-24",
-     242960.31
-    ],
     [
      "2025-12-26",
      245565.33
@@ -2071,71 +2059,83 @@
     [
      "2026-12-21",
      244755.58
+    ],
+    [
+     "2026-12-22",
+     245528.03
+    ],
+    [
+     "2026-12-23",
+     245441.82
+    ],
+    [
+     "2026-12-24",
+     245106.71
     ]
    ],
    "movers": {
     "gainers": [
      {
-      "symbol": "FFC",
-      "name": "Fauji Fertilizer Company Limited",
-      "price": 576.54,
-      "change_pct": -0.08
-     },
-     {
-      "symbol": "HUBC",
-      "name": "The Hub Power Company Limited",
-      "price": 206.79,
-      "change_pct": -0.61
+      "symbol": "FFL",
+      "name": "Fauji Foods Limited",
+      "price": 14.06,
+      "change_pct": 2.18
      },
      {
       "symbol": "MTL",
       "name": "Millat Tractors Limited",
-      "price": 291.38,
-      "change_pct": -0.62
+      "price": 295.9,
+      "change_pct": 1.29
      },
      {
-      "symbol": "SYS",
-      "name": "Systems Limited",
-      "price": 115.97,
-      "change_pct": -0.7
+      "symbol": "OGDC",
+      "name": "Oil & Gas Development Company Limited",
+      "price": 279.12,
+      "change_pct": 0.73
      },
      {
-      "symbol": "MARI",
-      "name": "Mari Energies Limited",
-      "price": 669.18,
-      "change_pct": -0.94
+      "symbol": "EFERT",
+      "name": "Engro Fertilizers Limited",
+      "price": 224.02,
+      "change_pct": 0.67
+     },
+     {
+      "symbol": "NCPL",
+      "name": "Nishat Chunian Power Limited",
+      "price": 40.3,
+      "change_pct": 0.6
      }
     ],
     "losers": [
      {
-      "symbol": "PRL",
-      "name": "Pakistan Refinery Limited",
-      "price": 71.77,
-      "change_pct": -9.12
+      "symbol": "CNERGY",
+      "name": "Cnergyico PK  Limited",
+      "price": 10.33,
+      "change_pct": -3.64
+     },
+     {
+      "symbol": "NML",
+      "name": "Nishat Mills Limited",
+      "price": 120.28,
+      "change_pct": -2.49
      },
      {
       "symbol": "NRL",
       "name": "National Refinery Limited",
-      "price": 406.54,
-      "change_pct": -4.5
+      "price": 400.8,
+      "change_pct": -2.35
      },
      {
-      "symbol": "PPL",
-      "name": "Pakistan Petroleum Limited",
-      "price": 195.99,
-      "change_pct": -3.49
+      "symbol": "PRL",
+      "name": "Pakistan Refinery Limited",
+      "price": 72.29,
+      "change_pct": -2.16
      },
      {
-      "symbol": "FFL",
-      "name": "Fauji Foods Limited",
-      "price": 13.7,
-      "change_pct": -3.32
-     },
-     {
-      "symbol": "AIRLINK",
-      "name": "Air Link Communication Limited",
-      "price": 94.17,
-      "change_pct": -3.32
+      "symbol": "ATRL",
+      "name": "Attock Refinery Limited",
+      "price": 826.0,
+      "change_pct": -1.35
      }
     ]
    }
@@ -2145,35 +2145,35 @@
   {
    "symbol": "NOVENTRA",
    "sector": "Chemical",
-   "price": 23.08,
+   "price": 24.5,
    "dividend_yield": 24.57,
-   "pe_ratio": 6.81
+   "pe_ratio": 7.23
   },
   {
    "symbol": "NBP",
    "sector": "Commercial Banks",
-   "price": 176.02,
+   "price": 173.82,
    "dividend_yield": 21.26,
-   "pe_ratio": 5.49
+   "pe_ratio": 5.43
   },
   {
    "symbol": "POL",
    "sector": "Oil & Gas Exploration Companies",
-   "price": 672.45,
+   "price": 702.34,
    "dividend_yield": 13.25,
-   "pe_ratio": 5.5
+   "pe_ratio": 5.75
   },
   {
    "symbol": "BAFL",
    "sector": "Commercial Banks",
-   "price": 58.46,
+   "price": 58.3,
    "dividend_yield": 13.19,
-   "pe_ratio": 2.93
+   "pe_ratio": 2.92
   },
   {
    "symbol": "HMB",
    "sector": "Commercial Banks",
-   "price": 102.01,
+   "price": 101.96,
    "dividend_yield": 12.3,
    "pe_ratio": 5.61
   }
@@ -2182,14 +2182,14 @@
   "symbol": "LUCK",
   "sector": 804.0,
   "listed_in": "ACI,ALLSHR,KMI30,KMIALLSHR,KSE100,KSE100PR,KSE30,MII30,MZNPI,NBPPGI,NITPGI,UPP9",
-  "market_cap": 594233300000.0,
-  "price": 405.62,
-  "change_pct": -1.0,
-  "change_1y_pct": -18.72,
-  "pe_ratio": 12.09,
+  "market_cap": 589413450000.0,
+  "price": 402.33,
+  "change_pct": -0.76,
+  "change_1y_pct": -17.96,
+  "pe_ratio": 12.0,
   "dividend_yield": 1.2,
   "free_float": 439500000.0,
-  "volume_avg_30d": 1154061.0,
+  "volume_avg_30d": 903801.0,
   "badge": null,
   "ex_flag": null,
   "traded_today": true,
@@ -2197,12 +2197,12 @@
   "sector_name": "CEMENT"
  },
  "stats": {
-  "tickers": 1086,
+  "tickers": 1048,
   "screener_stocks": 760,
   "sectors": 37,
-  "downloads_last_month": 7866,
+  "downloads_last_month": 8447,
   "github_stars": 38,
-  "history_since": "2016-12-22"
+  "history_since": "2016-12-26"
  },
  "release": {
   "tag": "v1.5.0",
