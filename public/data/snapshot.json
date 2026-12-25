@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:52:31+00:00",
+ "generated_at": "2026-12-25T17:53:20+00:00",
  "as_of": "2026-12-24",
  "indices": {
   "KSE100": {
@@ -2189,7 +2189,7 @@
   "pe_ratio": 12.0,
   "dividend_yield": 1.2,
   "free_float": 439500000.0,
-  "volume_avg_30d": 903801.0,
+  "volume_avg_30d": 880706.0,
   "badge": null,
   "ex_flag": null,
   "traded_today": true,
@@ -2200,7 +2200,7 @@
   "tickers": 1048,
   "screener_stocks": 760,
   "sectors": 37,
-  "downloads_last_month": 8447,
+  "downloads_last_month": 8546,
   "github_stars": 38,
   "history_since": "2016-12-26"
  },
